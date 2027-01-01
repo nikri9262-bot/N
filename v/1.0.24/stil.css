@@ -98,3 +98,4 @@ table{border-collapse:collapse;width:100%;font-size:17px;font-variant-numeric:ta
 @media(max-width:800px){.mp{grid-template-columns:1fr;max-height:none}.mp .rechts{max-height:none;padding:22px 20px}.kontoz{grid-template-columns:1fr}.kn3{justify-content:flex-start}}
 @media(max-height:800px) and (min-width:941px){.haupt h1{font-size:13vh;margin-bottom:8px}.haupt nav{gap:9px;padding-top:20px;padding-bottom:14px}.haupt .reiter button{padding-top:7px;padding-bottom:7px}.haupt nav .freunde{padding:10px 14px}.haupt nav .gross{padding-top:15px;padding-bottom:15px}}
 .version{font-size:16px!important;font-weight:800;color:var(--tinte)!important}.tor .version{margin-top:auto}.haupt nav{overflow:auto;scrollbar-width:none}.haupt nav .version{flex:none}
+a.knopf{display:block;background:var(--blau);color:#fff;font:800 19px/1.15 Archivo,Arial;padding:15px 18px;text-decoration:none}a.knopf:hover{filter:brightness(1.1)}

@@ -26,4 +26,5 @@ export const WISSEN=`WAS DU ÜBER N WEISST (nur erzählen, wenn er fragt; Neuigk
 - Version 1.0.21: Sachen am Boden und Tote kann man jetzt schon aus etwa 4 Metern nehmen, sobald das Fadenkreuz drauf ist. Man kann je 4 Medkits, Granaten und Molotows tragen.
 - Version 1.0.22: Neuer Mehrspieler. Jeder macht sich ein Konto mit Name und Passwort, jeden Namen gibt es nur einmal. Ganz Neue müssen warten, bis der Admin sie zulässt. Er kann Leute auch ablehnen oder später sperren. Er sieht auch alle Passwörter.
 - Version 1.0.23: Eigenes Menü nur für Mehrspieler und eigenes Menü nur für den Admin (Konten verwalten, sperren, Nachricht an alle). Nur der Admin kann dich, Claude, einladen. Dort lädt man Leute in die Gruppe ein oder fragt, ob man beitreten darf. Sonst ist jeder allein in seiner Gruppe. Im Spiel nimmt man mit O an und lehnt mit P ab.
+- Version 1.0.24: N gibt es jetzt auch als eigene Webseite. Da können Freunde ohne Claude-Konto mitspielen, du bist dort aber nur mit einfachen Befehlen dabei.
 - Später sollen noch mehr krasse Waffen und Gegenstände dazukommen.`;

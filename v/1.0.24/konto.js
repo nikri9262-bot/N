@@ -20,7 +20,7 @@ export const Konto={an:false,admin:false,ich:null,L:new Map(),P:new Map(),da:fal
     if(e&&this.wunsch){/* gerade reingelassen: gleich angemeldet */this.setzWunsch(null);this.merke(true)}else if(this.wunsch&&!this.wunsch.lo&&this.vergeben(this.wunsch.n)){this.fehler='Den Namen „'+this.wunsch.n+'“ hat gerade jemand anderes bekommen. Nimm einen anderen.';this.setzWunsch(null)}h.neu()};this.nimm=nimm;
   db.collection('leute').onSnapshot(nimm,()=>{this.langsam=true;h.neu()});
   if(this.admin){db.collection('pw').onSnapshot(s=>{this.P=new Map(s.docs.map(d=>[d.id,String(d.data()?.p??'')]));h.neu()},()=>{});this.holSchluessel()}let st='';setInterval(()=>{const x=this.stand;if(x!=st){st=x;h.neu()}},4000);h.neu()},
- async holSchluessel(){try{const s=await this.db.doc('geheim/schluessel').get();if(s.exists)this.priv=await crypto.subtle.importKey('jwk',s.data().jwk,RSA,false,['decrypt']);this.h.neu()}catch{this.hinweis='Der Schlüssel für neue Anfragen lädt nicht. Mach N zu und wieder auf.'}},
+ async holSchluessel(){try{const s=await this.db.doc('geheim/schluessel').get();if(s.exists)this.priv=await crypto.subtle.importKey('jwk',s.data().jwk,RSA,false,['decrypt']);/* der Link, mit dem ich auf der eigenen Webseite Admin werde */const w=window.NWEB?null:await this.db.doc('geheim/web').get();if(w?.exists&&/^https:\/\/[\w.-]+\.github\.io\//.test(w.data().url))this.web=w.data().url+'#admin='+encodeURIComponent(w.data().key);this.h.neu()}catch{this.hinweis='Der Schlüssel für neue Anfragen lädt nicht. Mach N zu und wieder auf.'}},
  merke(a){this.drin=a;schreib('drin',a?this.ich:null)},
  setzWunsch(w){this.wunsch=w;schreib('wunsch',w)},
  // laden, neu (noch kein Konto), login, warten, ok, zu. aus = N laeuft ohne Claude-Seite, dann gibt es keine Konten
