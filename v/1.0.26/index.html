@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>N</title>
+<meta name="description" content="N: verteidige mit deinen Freunden das Haus gegen die Roten."><meta name="robots" content="noindex"><link rel="icon" href="../../N.ico"><link rel="manifest" href="../../manifest.json"><meta name="theme-color" content="#14181e">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>@font-face{font-family:Archivo;src:url(../../teile/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}</style><link rel="stylesheet" href="stil.css">
+<script type="importmap">{"imports":{"three":"../../teile/three.module.min.js","three/addons/":"../../teile/addons/"}}</script></head>
+<body><script>addEventListener("error",e=>{const p=document.querySelector("#menue p");if(p&&p.textContent.startsWith("N wird"))p.textContent=/webgl/i.test(e.message||"")?"Dein Browser kann keine 3D-Grafik. Probier Chrome oder Edge am PC.":"N konnte nicht starten. Mach N zu und wieder auf."})</script><canvas id="bild"></canvas>
+<div id="hud" hidden><div id="tunnel"></div><div id="spritz"></div>
+ <div id="rohr" hidden><svg viewBox="-100 -100 200 200" aria-hidden="true"><path d="M-96 0H-14M96 0H14M0 96V14"/><path class="duenn" d="M-14 0H14M0 14V-96M-40 -3V3M-27 -3V3M27 -3V3M40 -3V3M-3 27H3M-3 40H3M-2 53H2"/><circle r="97"/></svg></div>
+ <div id="kreuz"><i></i><i></i><i></i><i></i><b></b></div><div id="marke"></div><div id="blasen"></div>
+ <div id="kopfzeile"><div id="welle"></div><div id="uhr"></div><div id="info"></div></div><div id="meldung" role="status"></div><div id="klopft" role="status" hidden></div>
+ <div id="tun"></div><div id="balken" hidden><span></span><i><b></b></i></div>
+ <div id="wir"></div><div id="wunden" hidden></div><div id="waffe"></div><div id="reden"></div><div id="mikro" hidden></div>
+ <form id="tippen" hidden><input id="satz" maxlength="300" autocomplete="off" placeholder="Sag Claude etwas, Enter schickt es ab" aria-label="Sag etwas"></form>
+ <div id="wund"></div><div id="brand"></div><div id="druck"></div><div id="staub"></div><div id="auftrag" hidden></div><div id="richtung"></div></div>
+<section id="tasche" hidden></section><div id="ruf" role="status" hidden></div><section id="menue"><p class="laedt">N wird gebaut …</p></section>
+<script>window.NVER="1.0.26"</script><script type="module" src="web.js"></script>
+<script type="module" src="spiel.js" onerror="document.querySelector('#menue p').textContent='N konnte nicht geladen werden. Prüf dein Internet und lade die Seite neu.'"></script></body></html>
