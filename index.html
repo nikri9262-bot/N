@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>N</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="N.ico"><style>html{background:#9db4c4;font:900 28px Arial,sans-serif;color:#14171c}body{margin:0;height:100vh;display:grid;place-items:center}</style></head><body><p>N wird geladen …</p><script>
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>N</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="N.ico"><link rel="manifest" href="manifest.json"><style>html{background:#9db4c4;font:900 28px Arial,sans-serif;color:#14171c}body{margin:0;height:100vh;display:grid;place-items:center}</style></head><body><p>N wird geladen …</p><script>
 // Sucht immer die neueste Version
 (async()=>{try{const v=(await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json()).version;location.replace('v/'+v+'/'+location.hash)}catch{document.querySelector('p').textContent='Kein Internet. Mach N zu und wieder auf.'}})()
 </script></body></html>
